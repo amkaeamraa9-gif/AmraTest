@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AmraTest", "ConsoleApp3\AmraTest.csproj", "{2A78EDA0-6EA1-4919-BAE4-EFC5EBB53D33}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AmraLibrary", "..\ClassLibrary3\ClassLibrary3\AmraLibrary.csproj", "{2A0E89E6-4CB7-474C-8868-ED5BFD3C5BC8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2A78EDA0-6EA1-4919-BAE4-EFC5EBB53D33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A78EDA0-6EA1-4919-BAE4-EFC5EBB53D33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A78EDA0-6EA1-4919-BAE4-EFC5EBB53D33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A78EDA0-6EA1-4919-BAE4-EFC5EBB53D33}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2A0E89E6-4CB7-474C-8868-ED5BFD3C5BC8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A0E89E6-4CB7-474C-8868-ED5BFD3C5BC8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A0E89E6-4CB7-474C-8868-ED5BFD3C5BC8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A0E89E6-4CB7-474C-8868-ED5BFD3C5BC8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {205C0DF9-5AD5-4AF5-9F1C-2DD61977AE5C}
+	EndGlobalSection
+EndGlobal
